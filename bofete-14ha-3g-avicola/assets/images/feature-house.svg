@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#2a3530"/>
+  <rect width="800" height="350" fill="url(#sky2)"/>
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a6b5a"/>
+      <stop offset="100%" stop-color="#2a3530"/>
+    </linearGradient>
+  </defs>
+  <rect y="400" width="800" height="200" fill="#1a2421"/>
+  <!-- Main house -->
+  <rect x="220" y="220" width="360" height="180" fill="#faf8f4" rx="4"/>
+  <path d="M200 220 L400 120 L600 220" fill="#c9a227"/>
+  <!-- Windows -->
+  <rect x="260" y="260" width="60" height="70" fill="#87a89a" rx="2"/>
+  <rect x="480" y="260" width="60" height="70" fill="#87a89a" rx="2"/>
+  <rect x="360" y="320" width="80" height="80" fill="#1a4d2e" rx="2"/>
+  <!-- Porch columns -->
+  <rect x="340" y="300" width="12" height="100" fill="#e8dcc8"/>
+  <rect x="448" y="300" width="12" height="100" fill="#e8dcc8"/>
+  <!-- Landscaping -->
+  <ellipse cx="150" cy="420" rx="60" ry="30" fill="#1a4d2e"/>
+  <ellipse cx="650" cy="430" rx="70" ry="35" fill="#1a4d2e"/>
+  <ellipse cx="400" cy="440" rx="100" ry="20" fill="#2d6a4f"/>
+</svg>
